@@ -1,0 +1,3 @@
+Welcome to the JRubyArt-examples wiki!
+
+The purpose of this distro is to provide example sketches for JRubyArt, if would like to contribute examples please do so. If you would like to write about the examples here is the place to do it...
